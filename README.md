@@ -4,7 +4,7 @@ Welcome to the Volatility 75 Index Free Indicators and Robots repository.
 
 This project is a curated collection of free trading indicators, automated strategies, and trading robots designed specifically for Deriv’s Volatility 75 Index (V75) — one of the most aggressive and fast-moving synthetic indices.
 
-<a href="https://track.deriv.com/_X4my-_6ZqrApl7dR3lTXiGNd7ZgqdRLk/1/">CLICK HERE TO CREATE DERIV FREE ACCOUNT</a>
+<a href="https://track.deriv.com/_X4my-_6ZqrApl7dR3lTXiGNd7ZgqdRLk/1/">CLICK HERE TO CREATE VOLATILITY 75 INDEX FREE ACCOUNT</a>
 
 This repository is built for traders who understand one core truth:
 
